@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: coffee-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/coffees
+    username: coffeeUser
+    password: coffeePassword
+  jpa:
+    hibernate:
+      ddl-auto: update
